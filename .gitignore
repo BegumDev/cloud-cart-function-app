@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 local.settings.json
 .python_packages/
+.vscode/
